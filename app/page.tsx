@@ -98,10 +98,10 @@ export default function Home() {
       <div className="relative group">
         <div
           className="absolute -inset-1 
-                        bg-gradient-to-b from-untitle-green-hover to-untitle-cyan 
+                        bg-gradient-to-b from-untitle-red to-untitle-pink 
                         rounded-lg 
                         mt-4 
-                        blur-xl 
+                        blur-lg
                         opacity-75 
                         group-hover:opacity-100 
                         transition 
@@ -111,7 +111,7 @@ export default function Home() {
         ></div>
         <div className="relative bg-white shadow-md rounded-lg p-8 w-full min-w-2xl w-3xl">
           <div className="flex justify-center mb-6">
-            <img src="/top.png" alt="Logo" width="200" />
+            <img src="/nt.png" alt="Logo" width="200" />
           </div>
           <div className="flex justify-center mb-20">
             <h1 className="text-4xl font-extrabold text-center text-untitle-text">
@@ -173,7 +173,7 @@ export default function Home() {
             <div className="gap-8 items-start justify-center">
               <button
                 onClick={handleSubmit}
-                className="w-full mt-4 bg-untitle-green text-white py-2 font-semibold rounded hover:bg-untitle-blue transition relative group-hover:text-gray-100 transition duration-200"
+                className="w-full mt-4 bg-red-600 text-white py-2 font-semibold rounded hover:bg-orange-500 transition relative group-hover:text-gray-100 transition duration-200"
               >
                 SUBMIT
               </button>
